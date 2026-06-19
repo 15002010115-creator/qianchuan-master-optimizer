@@ -1,0 +1,11 @@
+{
+  "scope": {
+    "account": "test-account",
+    "product": "test-product",
+    "traffic_mode": "live"
+  },
+  "diagnosis": "Opening promise and live-room first frame were mismatched.",
+  "predicted_outcome": "Aligning them should improve qualified stay without increasing refund risk.",
+  "actual_outcome": "Pending next comparable live session.",
+  "rule_decision": "pending"
+}

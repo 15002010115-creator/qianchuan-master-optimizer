@@ -1,0 +1,9 @@
+{
+  "task": "change_roi_target",
+  "page": "live promotion plan list",
+  "entry_path": ["实时投放", "直播推广", "计划列表"],
+  "stable_labels": ["ROI目标", "编辑"],
+  "identity_signal": "plan ID and account ID visible",
+  "success_signal": "new ROI target displayed in the exact plan row",
+  "failure_modes": ["wrong account", "stale row", "confirmation dialog not submitted"]
+}

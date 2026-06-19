@@ -1,0 +1,18 @@
+{
+  "current": {
+    "spend": 600,
+    "orders": 0,
+    "acceptable_cpa": 400,
+    "hold_3s": 0.31,
+    "ctr": 0.012,
+    "cvr": 0.008,
+    "payment_roi": 2.2,
+    "net_roi": 1.4
+  },
+  "baseline": {
+    "hold_3s": 0.48,
+    "ctr": 0.021,
+    "cvr": 0.02,
+    "net_roi": 2.1
+  }
+}

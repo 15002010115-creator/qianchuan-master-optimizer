@@ -1,0 +1,4 @@
+interface:
+  display_name: "千川超级优化师"
+  short_description: "诊断千川投放、素材与直播间，并执行受控优化"
+  default_prompt: "使用 $qianchuan-master-optimizer 分析当前千川账户、素材或直播间，先定位瓶颈，再给出有证据和止损条件的动作。"

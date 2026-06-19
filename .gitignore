@@ -12,3 +12,6 @@ test_output/
 *.png
 *.jpg
 *.jpeg
+gh-auth-*.txt
+.qianchuan/
+dist/

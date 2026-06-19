@@ -1,0 +1,21 @@
+{
+  "current": {
+    "account": "replace-with-account-name",
+    "date_range": "2026-06-01/2026-06-01",
+    "spend": 1200,
+    "orders": 8,
+    "acceptable_cpa": 180,
+    "hold_3s": 0.42,
+    "ctr": 0.018,
+    "cvr": 0.024,
+    "payment_roi": 2.4,
+    "net_roi": 1.9,
+    "refund_rate": 0.12
+  },
+  "baseline": {
+    "hold_3s": 0.48,
+    "ctr": 0.021,
+    "cvr": 0.03,
+    "net_roi": 2.2
+  }
+}

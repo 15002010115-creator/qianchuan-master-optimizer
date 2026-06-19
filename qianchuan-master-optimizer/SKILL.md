@@ -31,6 +31,7 @@ Read only the references needed:
 - Current learning, creator-video ingestion, source quality: [research-and-learning.md](references/research-and-learning.md)
 - Report and operation-log formats: [output-contracts.md](references/output-contracts.md)
 - Persistent account memory, calibration, and self-upgrade: [self-improvement.md](references/self-improvement.md)
+- Official source index and freshness boundaries: [official-sources.md](references/official-sources.md)
 
 For brand-specific truth, load the relevant local brand skill or files. Do not mix one brand's thresholds, customers, margins, or creative conclusions into another account.
 

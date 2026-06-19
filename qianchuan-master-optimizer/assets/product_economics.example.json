@@ -1,0 +1,10 @@
+{
+  "product": "replace-with-product",
+  "selling_price": 199,
+  "product_cost": 60,
+  "logistics": 12,
+  "commission": 30,
+  "platform_and_payment_fees": 10,
+  "expected_after_sales_cost": 8,
+  "recognized_revenue": 199
+}

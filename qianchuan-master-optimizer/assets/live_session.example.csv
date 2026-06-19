@@ -1,0 +1,2 @@
+timestamp,phase,host,product,spend,payment_roi,net_roi,orders,entry_rate,avg_stay_seconds,product_click_rate,frame_note,script_note
+2026-06-01T17:10:00+08:00,opening,host-a,sku-a,200,2.1,1.8,2,0.11,38,0.07,product too small in frame,opening lacks target-user cue

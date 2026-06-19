@@ -1,0 +1,2 @@
+material_id,material_name,traffic_job,spend,impressions,hold_3s,ctr,room_entry_rate,product_click_rate,orders,cvr,payment_roi,net_roi,refund_rate
+demo-001,replace-with-video-name,live-entry,500,20000,0.45,0.021,0.12,0.08,4,0.019,2.3,1.9,0.12

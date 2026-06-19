@@ -9,6 +9,7 @@ test_output/
 *.wav
 *.xlsx
 *.csv
+!qianchuan-master-optimizer/assets/*.csv
 *.png
 *.jpg
 *.jpeg

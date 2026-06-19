@@ -35,6 +35,15 @@ class ProductTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("findings", result.stdout)
 
+    def test_demo_survives_legacy_windows_encoding(self):
+        import os
+
+        env = os.environ.copy()
+        env["PYTHONIOENCODING"] = "cp1252"
+        result = self.run_cli("demo", env=env)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("findings", result.stdout)
+
     def test_doctor_allows_fresh_machine(self):
         with tempfile.TemporaryDirectory() as temp:
             import os

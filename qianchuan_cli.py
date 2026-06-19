@@ -19,8 +19,14 @@ ASSETS_DIR = SKILL_DIR / "assets"
 
 
 def print_json(data: object) -> None:
-    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     print(json.dumps(data, ensure_ascii=False, indent=2))
+
+
+def configure_output() -> None:
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure:
+            reconfigure(encoding="utf-8", errors="replace")
 
 
 def copy_tree(source: Path, target: Path, overwrite: bool = False) -> None:
@@ -111,7 +117,10 @@ def command_init(args: argparse.Namespace) -> int:
 
 def run_script(script_name: str, arguments: list[str]) -> int:
     command = [sys.executable, str(SKILL_DIR / "scripts" / script_name), *arguments]
-    return subprocess.run(command).returncode
+    environment = os.environ.copy()
+    environment["PYTHONIOENCODING"] = "utf-8"
+    environment["PYTHONUTF8"] = "1"
+    return subprocess.run(command, env=environment).returncode
 
 
 def command_diagnose(args: argparse.Namespace) -> int:
@@ -174,6 +183,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main() -> int:
+    configure_output()
     args = build_parser().parse_args()
     return args.func(args)
 
